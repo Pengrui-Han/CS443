@@ -1,0 +1,8 @@
+Setting                     Method             V_est   TrueRet      Bias  FinalRet   Seeds
+------------------------------------------------------------------------------------------
+CartPole (standard)         DQN                66.31     84.62    -18.31    194.92       3
+CartPole (standard)         Double DQN         66.17     78.44    -12.27    144.97       3
+CartPole (noisy reward)     DQN                81.51     66.39    +15.12    137.13       3
+CartPole (noisy reward)     Double DQN         76.63     66.69     +9.94    148.33       3
+LunarLander                 DQN                80.48     42.32    +38.16     61.77       3
+LunarLander                 Double DQN         75.55     43.46    +32.09    -52.35       3

@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "title": "V_*(s) = sin(s)",
+      "degree": 6,
+      "avg_error_Q": 0.6114528850108868,
+      "avg_error_DoubleQ": -0.021266141708695115
+    },
+    {
+      "title": "V_*(s) = 2,e^{-s^2}  (d=6)",
+      "degree": 6,
+      "avg_error_Q": 0.47270374435069046,
+      "avg_error_DoubleQ": 0.016576456575592435
+    },
+    {
+      "title": "V_*(s) = 2,e^{-s^2}  (d=9)",
+      "degree": 9,
+      "avg_error_Q": 3.3465462940897934,
+      "avg_error_DoubleQ": -0.0164836411583752
+    }
+  ]
+}
